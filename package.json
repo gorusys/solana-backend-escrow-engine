@@ -1,0 +1,33 @@
+{
+  "name": "solana-backend-escrow-engine",
+  "version": "1.0.0",
+  "description": "Production-grade Solana escrow engine backend",
+  "scripts": {
+    "lint": "eslint .",
+    "test": "anchor test",
+    "build": "anchor build",
+    "deploy:devnet": "anchor deploy --provider.cluster devnet",
+    "cli:create": "ts-node app/cli/index.ts create-escrow",
+    "cli:deposit": "ts-node app/cli/index.ts deposit",
+    "cli:release": "ts-node app/cli/index.ts release",
+    "cli:cancel": "ts-node app/cli/index.ts cancel",
+    "cli:get": "ts-node app/cli/index.ts get-escrow"
+  },
+  "dependencies": {
+    "@coral-xyz/anchor": "^0.30.1",
+    "@solana/spl-token": "^0.4.9",
+    "@solana/web3.js": "^1.95.3"
+  },
+  "devDependencies": {
+    "@types/bn.js": "^5.1.5",
+    "@types/chai": "^4.3.19",
+    "@types/mocha": "^10.0.6",
+    "chai": "^4.5.0",
+    "mocha": "^10.7.3",
+    "ts-mocha": "^10.0.0",
+    "typescript": "^5.6.3"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

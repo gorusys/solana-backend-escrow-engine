@@ -1,0 +1,48 @@
+# Anchor / Solana
+.anchor/
+target/
+**/target/
+test-ledger/
+.DS_Store
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.npm
+.yarn-integrity
+
+# Build / IDL (optional: some teams commit target/idl and target/types)
+# target/
+
+# Env / secrets
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+id.json
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Rust
+Cargo.lock
+**/Cargo.lock
+
+# OS
+Thumbs.db
+*.log
+
+# Coverage / test
+coverage/
+.nyc_output/
+
+# Misc
+dist/
+*.tsbuildinfo
